@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>My Tools</title>
+<style>
+:root{font-family:system-ui,"Yu Gothic",Meiryo,sans-serif;color:#203147;background:#f4f7fb}
+*{box-sizing:border-box}body{margin:0}main{max-width:880px;margin:auto;padding:56px 24px}
+h1{font-size:clamp(32px,6vw,46px);line-height:1.2;margin:0 0 8px;letter-spacing:-.04em}
+.intro{color:#56677c;margin:0 0 40px;line-height:1.7}
+h2{font-size:14px;color:#56677c;margin:0 0 12px}
+a.tool{display:block;background:white;border:1px solid #dce5ef;border-radius:16px;padding:24px;text-decoration:none;color:inherit;box-shadow:0 4px 18px #142e4c0b}
+a.tool:hover,a.tool:focus-visible{border-color:#3478be;outline:2px solid #3478be;outline-offset:3px}
+.tool-title{display:flex;justify-content:space-between;align-items:center;gap:16px;font-size:20px;font-weight:750}
+.tool p{font-size:14px;color:#56677c;line-height:1.75;margin:10px 0 0}
+.tag{display:block;color:#2265a5;font-size:12px;font-weight:700;margin-top:14px}
+footer{margin-top:40px;font-size:13px;color:#56677c}footer a{color:#2265a5}
+</style>
+</head>
+<body>
+<main>
+<header><h1>My Tools</h1><p class="intro">ブラウザで使えるツール集</p></header>
+<section aria-labelledby="tools-heading">
+<h2 id="tools-heading">公開ツール</h2>
+<a class="tool" href="./land-price-map/">
+<span class="tool-title">6都府県の土地坪単価マップ <span aria-hidden="true">→</span></span>
+<p>東京都・埼玉県・神奈川県・千葉県・愛知県・大阪府の市区町村別の土地坪単価を地図で比較できます。</p>
+<span class="tag">Land Price Map</span>
+</a>
+</section>
+<footer><a href="https://github.com/Futa0104/my-tools">GitHub Repository</a></footer>
+</main>
+</body>
+</html>
